@@ -1,0 +1,20 @@
+{
+  "_说明": "aggregate.py 的输入示例。金额单位万元。三层榜单分别列出，演示分层去重规则：daily 与 three_day 数据各自独立聚合，绝不合并。",
+  "query_time": "2026-12-01 16:00",
+  "window_label": "2026-11-25 至 12-01",
+  "stocks": {
+    "600410": {
+      "name": "华胜天成",
+      "records": [
+        {"date": "2026-11-25", "list_type": "daily", "reason": "换手率20%", "side": "buy", "seat": "沪股通专用", "amount": 17044.57},
+        {"date": "2026-11-25", "list_type": "daily", "reason": "换手率20%", "side": "buy", "seat": "长江证券台州市府大道证券营业部", "amount": 9014.09},
+        {"date": "2026-11-25", "list_type": "daily", "reason": "换手率20%", "side": "sell", "seat": "沪股通专用", "amount": 12745.50},
+        {"date": "2026-11-25", "list_type": "daily", "reason": "换手率20%", "side": "sell", "seat": "国泰海通证券上海长宁区江苏路证券营业部", "amount": 13654.10},
+        {"date": "2026-11-26", "list_type": "daily", "reason": "换手率20%", "side": "buy", "seat": "沪股通专用", "amount": 14485.22},
+        {"date": "2026-11-26", "list_type": "daily", "reason": "换手率20%", "side": "sell", "seat": "国信证券浙江互联网分公司", "amount": 6557.96},
+        {"date": "2026-11-27", "list_type": "three_day", "reason": "连续三日涨幅偏离累计20%", "side": "buy", "seat": "沪股通专用", "amount": 38651.46},
+        {"date": "2026-11-27", "list_type": "three_day", "reason": "连续三日涨幅偏离累计20%", "side": "sell", "seat": "沪股通专用", "amount": 41336.14}
+      ]
+    }
+  }
+}

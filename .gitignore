@@ -1,0 +1,19 @@
+# 运行时产物
+*.html
+_check_biz.js
+lhb_input.json
+lhb_agg.json
+*_preview.png
+*.png
+
+# 本地配置（含凭证/标的选择）
+config/targets.json
+config/push.json
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
+Thumbs.db

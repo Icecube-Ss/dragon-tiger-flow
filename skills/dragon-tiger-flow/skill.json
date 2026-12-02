@@ -1,0 +1,27 @@
+{
+  "id": "dragon-tiger-flow",
+  "displayName": {
+    "en": "Dragon-Tiger Seat Capital Flow",
+    "zh": "龙虎榜席位资金流向"
+  },
+  "tagline": {
+    "en": "Aggregate A-share dragon-tiger list seats by layered de-duplication (daily / 3-day / abnormal), render a self-contained Apple-HIG-styled HTML dashboard with inline ECharts.",
+    "zh": "A 股龙虎榜席位按分层去重聚合（单日/三日累计/严重异常），生成 Apple HIG 风格、内联 ECharts 的自包含 HTML 资金看板。"
+  },
+  "version": "1.0.0",
+  "license": "MIT",
+  "entrypoints": {
+    "skill": "SKILL.md",
+    "readme": "../../README.md"
+  },
+  "categories": ["finance", "data-visualization"],
+  "tags": ["龙虎榜", "席位", "资金流向", "A股", "看板", "dashboard"],
+  "hosts": [
+    { "id": "workbuddy", "label": "WorkBuddy" },
+    { "id": "qoder", "label": "Qoder" },
+    { "id": "codex", "label": "Codex" },
+    { "id": "claude-code", "label": "Claude Code" }
+  ],
+  "requires": ["python3", "financial data source (e.g. Eastmoney via connected MCP)"],
+  "optional": ["node (for JS syntax check)", "Chrome/Edge (for headless render verification)"]
+}
